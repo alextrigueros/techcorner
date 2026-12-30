@@ -19,7 +19,7 @@ Proyecto final del Grado Superior de Desarrollo de Aplicaciones Web (DAW).
 
 - **Backend**: PHP (MVC sin framework), MySQL
 - **Frontend**: HTML, CSS, JavaScript
-- **IA / Chatbot**: Python, [Ollama](https://ollama.com/) (modelo `gemma3:4b` + `nomic-embed-text-v2-moe`), LangChain
+- **IA / Chatbot**: Python, Ollama (modelo `gemma3:4b` + `nomic-embed-text-v2-moe`), LangChain
 
 ## Estructura del proyecto
 
@@ -46,7 +46,7 @@ techcorner/
 - PHP 8+ con extensión `mysqli`
 - MySQL / MariaDB
 - Python 3.10+ (solo para el chatbot)
-- [Ollama](https://ollama.com/) corriendo con los modelos `gemma3:4b` y `nomic-embed-text-v2-moe`
+- Ollama corriendo con los modelos `gemma3:4b` y `nomic-embed-text-v2-moe`
 
 ### Pasos
 
